@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Status board. Building: dark-mode resume builder, e-commerce style app, UI/UX polish. Learning: React and Next.js, Python, CS fundamentals and DSA. Looking for: collaborators, auth and performance guidance, Python and web internships.">
+<title>What I am up to</title>
+<g transform="translate(10,10)">
+<rect width="280" height="210" rx="14" fill="#fffdf7" stroke="#d6cbb2" stroke-width="1.5"/>
+<rect x="0" y="0" width="280" height="6" rx="3" fill="#c2410c" opacity="0.9"/>
+<text x="22" y="42" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#c2410c">BUILDING</text>
+<rect x="22" y="76" width="8" height="8" rx="2" fill="#c2410c"/>
+<text x="40" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Dark-mode resume builder</text>
+<rect x="22" y="112" width="8" height="8" rx="2" fill="#c2410c"/>
+<text x="40" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">E-commerce style app (Mart)</text>
+<rect x="22" y="148" width="8" height="8" rx="2" fill="#c2410c"/>
+<text x="40" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">UI/UX polish on my projects</text>
+<rect x="22" y="188" width="236" height="4" rx="2" fill="#d6cbb2"/>
+<rect x="22" y="188" width="0" height="4" rx="2" fill="#c2410c"><animate attributeName="width" values="0;236;236;0" keyTimes="0;0.6;0.9;1" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect>
+</g>
+<g transform="translate(310,10)">
+<rect width="280" height="210" rx="14" fill="#fffdf7" stroke="#d6cbb2" stroke-width="1.5"/>
+<rect x="0" y="0" width="280" height="6" rx="3" fill="#0f766e" opacity="0.9"/>
+<text x="22" y="42" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#0f766e">LEARNING</text>
+<rect x="22" y="76" width="8" height="8" rx="2" fill="#0f766e"/>
+<text x="40" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">React + Next.js, deployments</text>
+<rect x="22" y="112" width="8" height="8" rx="2" fill="#0f766e"/>
+<text x="40" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Python: data, automation, ML</text>
+<rect x="22" y="148" width="8" height="8" rx="2" fill="#0f766e"/>
+<text x="40" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">CS fundamentals + DSA</text>
+<rect x="22" y="188" width="236" height="4" rx="2" fill="#d6cbb2"/>
+<rect x="22" y="188" width="0" height="4" rx="2" fill="#0f766e"><animate attributeName="width" values="0;236;236;0" keyTimes="0;0.6;0.9;1" dur="5s" begin="0.8s" repeatCount="indefinite"/></rect>
+</g>
+<g transform="translate(610,10)">
+<rect width="280" height="210" rx="14" fill="#fffdf7" stroke="#d6cbb2" stroke-width="1.5"/>
+<rect x="0" y="0" width="280" height="6" rx="3" fill="#6d28d9" opacity="0.9"/>
+<text x="22" y="42" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#6d28d9">LOOKING FOR</text>
+<rect x="22" y="76" width="8" height="8" rx="2" fill="#6d28d9"/>
+<text x="40" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Web + open-source collaborators</text>
+<rect x="22" y="112" width="8" height="8" rx="2" fill="#6d28d9"/>
+<text x="40" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Auth &amp; performance guidance</text>
+<rect x="22" y="148" width="8" height="8" rx="2" fill="#6d28d9"/>
+<text x="40" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">Python / web internships</text>
+<rect x="22" y="188" width="236" height="4" rx="2" fill="#d6cbb2"/>
+<rect x="22" y="188" width="0" height="4" rx="2" fill="#6d28d9"><animate attributeName="width" values="0;236;236;0" keyTimes="0;0.6;0.9;1" dur="5s" begin="1.6s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
