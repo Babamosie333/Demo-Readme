@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" role="img" aria-label="Jump to About">
+<title>Jump to About</title>
+<defs><clipPath id="k"><rect x="1" y="1" width="138" height="42" rx="21"/></clipPath><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#f5b942" stop-opacity="0"/><stop offset="0.5" stop-color="#f5b942" stop-opacity="0.35"/><stop offset="1" stop-color="#f5b942" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="138" height="42" rx="21" fill="#16233d" stroke="#2a3d63" stroke-width="1.5"/>
+<g clip-path="url(#k)"><rect x="-50" y="0" width="50" height="44" fill="url(#s)"><animateTransform attributeName="transform" type="translate" from="0 0" to="200 0" dur="3.2s" repeatCount="indefinite"/></rect></g>
+<rect x="19" y="18" width="8" height="8" rx="2" fill="#f5b942" transform="rotate(45 23 22)"><animateTransform attributeName="transform" type="rotate" from="45 23 22" to="405 23 22" dur="6s" repeatCount="indefinite"/></rect>
+<text x="38" y="27" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#e6edf7">ABOUT</text>
+</svg>

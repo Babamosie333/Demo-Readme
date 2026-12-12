@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="Email"><title>Email</title>
+<circle cx="50" cy="50" r="40" fill="#ea4335"/>
+<g><rect x="27" y="35" width="46" height="31" rx="5" fill="#fff"/><path d="M29 38 L50 54 L71 38" fill="none" stroke="#ea4335" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="1.6s" repeatCount="indefinite"/></g>
+<circle cx="50" cy="50" r="40" fill="none" stroke="#ea4335" stroke-width="3"><animate attributeName="r" values="40;48;48" keyTimes="0;0.8;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0;0" keyTimes="0;0.8;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle></svg>

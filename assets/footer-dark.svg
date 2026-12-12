@@ -1,14 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="If I play, I play to win. Break, fix, ship, repeat.">
-<title>If I play, I play to win</title>
-<defs>
-  <linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#f5b942" stop-opacity="0"/><stop offset="1" stop-color="#f5b942"/></linearGradient>
-</defs>
+<title>If I play, I play to win. Break, fix, ship, repeat.</title>
+<defs><linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#f5b942" stop-opacity="0"/><stop offset="1" stop-color="#f5b942"/></linearGradient></defs>
 <line x1="40" y1="26" x2="860" y2="26" stroke="#2a3d63" stroke-width="2" stroke-linecap="round"/>
-<g>
-  <rect x="-60" y="24" width="60" height="4" rx="2" fill="url(#trail)"/>
-  <circle cx="0" cy="26" r="5" fill="#f5b942"/>
-  <animateTransform attributeName="transform" type="translate" values="40,0;860,0;860,0" keyTimes="0;0.8;1" dur="5s" repeatCount="indefinite"/>
-</g>
-<text x="450" y="70" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#e6edf7">If I play, I play to win.</text>
-<text x="450" y="98" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#8fa3c4">break &#8594; fix &#8594; ship &#8594; repeat</text>
+<g><rect x="-60" y="24" width="60" height="4" rx="2" fill="url(#trail)"/><circle cx="0" cy="26" r="5" fill="#f5b942"/>
+<animateTransform attributeName="transform" type="translate" values="40,0;860,0;860,0" keyTimes="0;0.8;1" dur="5s" repeatCount="indefinite"/></g>
+<text x="450" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#e6edf7">If I play, I play to win.</text>
+<text x="450" y="100" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#8fa3c4">break &#8594; fix &#8594; ship &#8594; repeat</text>
 </svg>

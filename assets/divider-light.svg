@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="Section divider">
+<title>Section divider</title>
+<defs></defs>
+<line x1="40" y1="14" x2="418" y2="14" stroke="#d6cbb2" stroke-width="2" stroke-linecap="round"/>
+<line x1="482" y1="14" x2="860" y2="14" stroke="#d6cbb2" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(450,14)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="#c2410c"><animateTransform attributeName="transform" type="rotate" from="45" to="405" dur="6s" repeatCount="indefinite"/></rect></g>
+<circle r="3" cy="14" fill="#0f766e"><animate attributeName="cx" values="40;418;418" keyTimes="0;0.5;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle r="3" cy="14" fill="#0f766e"><animate attributeName="cx" values="860;482;482" keyTimes="0;0.5;1" dur="4s" repeatCount="indefinite"/></circle>
+</svg>

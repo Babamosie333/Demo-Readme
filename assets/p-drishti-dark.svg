@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="230" viewBox="0 0 430 230" role="img" aria-label="Project card: Jan Drishti. Civic issue-reporting platform for Kanpur, built with Next.js.">
+<title>Project card: Jan Drishti. Civic issue-reporting platform for Kanpur, built with Next.js.</title>
+<defs></defs>
+<rect x="1" y="1" width="428" height="228" rx="16" fill="#111b2e" stroke="#2a3d63" stroke-width="2"/>
+<path d="M17 1 H413 A16 16 0 0 1 429 17 V22 H1 V17 A16 16 0 0 1 17 1 Z" fill="#a78bfa"/>
+<g transform="translate(88,118)"><rect x="-52" y="-46" width="104" height="106" rx="14" fill="#16233d" stroke="#2a3d63" stroke-width="2"/><path d="M-52 -10 H52 M-52 22 H52 M-18 -46 V60 M18 -46 V60" stroke="#2a3d63" stroke-width="1.5" fill="none"/><ellipse cx="0" cy="40" rx="5" ry="2" fill="none" stroke="#a78bfa" stroke-width="2"><animate attributeName="rx" values="5;44;44" keyTimes="0;0.7;1" dur="3.5s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="ry" values="2;12;12" keyTimes="0;0.7;1" dur="3.5s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.7;1" dur="3.5s" begin="0.9s" repeatCount="indefinite"/></ellipse><g><animateTransform attributeName="transform" type="translate" values="0,-70;0,10;0,-6;0,10;0,10" keyTimes="0;0.3;0.4;0.5;1" dur="3.5s" repeatCount="indefinite"/><path d="M0 30 C-22 4 -28 -8 -28 -20 A28 28 0 0 1 28 -20 C28 -8 22 4 0 30 Z" fill="#a78bfa"/><circle cx="0" cy="-20" r="10" fill="#0b1220"/></g></g>
+<text x="176" y="68" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#e6edf7">Jan Drishti</text>
+<text x="176" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8fa3c4">Civic issue-reporting platform</text>
+<text x="176" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8fa3c4">for Kanpur, built with Next.js.</text>
+<rect x="176" y="150" width="70" height="22" rx="11" fill="#16233d" stroke="#a78bfa" stroke-width="1.3"/><text x="187" y="165" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e6edf7">Next.js</text><rect x="254" y="150" width="90" height="22" rx="11" fill="#16233d" stroke="#a78bfa" stroke-width="1.3"/><text x="265" y="165" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e6edf7">Civic tech</text><rect x="352" y="150" width="49" height="22" rx="11" fill="#16233d" stroke="#a78bfa" stroke-width="1.3"/><text x="363" y="165" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#e6edf7">Demo</text>
+<text x="176" y="206" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#a78bfa">VIEW ON GITHUB
+<animate attributeName="opacity" values="1;0.7;1" dur="2s" repeatCount="indefinite"/></text>
+<path d="M312 201 H328 M322 195 L328 201 L322 207" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<animateTransform attributeName="transform" type="translate" values="0,0;6,0;0,0" dur="1.2s" repeatCount="indefinite"/></path>
+</svg>
