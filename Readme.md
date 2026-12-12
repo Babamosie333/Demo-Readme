@@ -8,31 +8,7 @@
 
 <br>
 
-<a href="#about"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nav-about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/nav-about-light.svg">
-  <img alt="About" src="assets/nav-about-dark.svg" width="140">
-</picture></a> <a href="#projects"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/nav-projects-light.svg">
-  <img alt="Projects" src="assets/nav-projects-dark.svg" width="140">
-</picture></a> <a href="#stack"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nav-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/nav-stack-light.svg">
-  <img alt="Stack" src="assets/nav-stack-dark.svg" width="140">
-</picture></a> <a href="#stats"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nav-stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/nav-stats-light.svg">
-  <img alt="Stats" src="assets/nav-stats-dark.svg" width="140">
-</picture></a> <a href="#journey"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nav-journey-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/nav-journey-light.svg">
-  <img alt="Journey" src="assets/nav-journey-dark.svg" width="140">
-</picture></a> <a href="#contact"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nav-contact-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/nav-contact-light.svg">
-  <img alt="Contact" src="assets/nav-contact-dark.svg" width="140">
-</picture></a>
+<a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-about-light.svg"><img alt="About" src="assets/nav-about-dark.svg" width="112"></picture></a><a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-projects-light.svg"><img alt="Projects" src="assets/nav-projects-dark.svg" width="112"></picture></a><a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-stack-light.svg"><img alt="Stack" src="assets/nav-stack-dark.svg" width="112"></picture></a><a href="#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-stats-light.svg"><img alt="Stats" src="assets/nav-stats-dark.svg" width="112"></picture></a><a href="#journey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-journey-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-journey-light.svg"><img alt="Journey" src="assets/nav-journey-dark.svg" width="112"></picture></a><a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-contact-light.svg"><img alt="Contact" src="assets/nav-contact-dark.svg" width="112"></picture></a>
 
 <br><br>
 
@@ -60,60 +36,61 @@
 
 <br>
 
-<table>
-<tr>
-<td valign="top" width="33%">
+<p align="center"><sub>👇 Tap a card to open it</sub></p>
 
-**🔭 I'm currently working on**
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-working-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-working-light.svg"><img alt="I'm currently working on" src="assets/about-working-dark.svg" width="100%"></picture></summary>
+<br>
 
 - Building full-stack web projects like a dark-mode resume builder and an e-commerce style app, and polishing them for GitHub and portfolio use
 - Experimenting with Next.js deployments, GitHub Pages hosting, and improving UI/UX of my personal projects
 
-</td>
-<td valign="top" width="33%">
+</details>
 
-**🤝 I'm looking to collaborate on**
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-collab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-collab-light.svg"><img alt="I'm looking to collaborate on" src="assets/about-collab-dark.svg" width="100%"></picture></summary>
+<br>
 
 - Web development projects using HTML, CSS, JavaScript, React/Next.js, and simple backend APIs
 - Open-source tools or mini-apps related to productivity, resumes/portfolios, or learning dashboards for students
 
-</td>
-<td valign="top" width="33%">
+</details>
 
-**🆘 I'm looking for help with**
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-help-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-help-light.svg"><img alt="I'm looking for help with" src="assets/about-help-dark.svg" width="100%"></picture></summary>
+<br>
 
 - Advanced full-stack topics like authentication, performance optimization, and scalable project structure
 - Best practices for contributing to open-source projects and preparing for real-world Python/web development internships
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+</details>
 
-**🌱 I'm currently learning**
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-learning-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-learning-light.svg"><img alt="I'm currently learning" src="assets/about-learning-dark.svg" width="100%"></picture></summary>
+<br>
 
 - Modern front-end and full-stack development (React/Next.js, responsive UI, Git & GitHub workflows, and deployment pipelines)
 - Python for data analysis, automation, and basic machine learning, along with CS fundamentals and DSA from the BCA curriculum
 
-</td>
-<td valign="top">
+</details>
 
-**💬 Ask me about**
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-ask-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-ask-light.svg"><img alt="Ask me about" src="assets/about-ask-dark.svg" width="100%"></picture></summary>
+<br>
 
 - Building portfolio projects as a student, deploying sites from VS Code to GitHub Pages/Vercel, and organizing code for clarity
 - Using Python for small automation scripts, web scraping, and data handling with libraries like pandas and BeautifulSoup
 
-</td>
-<td valign="top">
+</details>
 
-**⚡ Fun fact**
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-fun-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/about-fun-light.svg"><img alt="Fun fact" src="assets/about-fun-dark.svg" width="100%"></picture></summary>
+<br>
 
 - I often turn my learning projects into mini "products" like resume builders or dashboards and then break them again just to fix and improve them
 - When not coding, I enjoy watching animated content and using those visuals as inspiration for UI ideas and side projects
 
-</td>
-</tr>
-</table>
+</details>
 
 ### 🧭 Pick your path
 

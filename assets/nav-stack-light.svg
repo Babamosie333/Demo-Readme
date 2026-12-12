@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" role="img" aria-label="Jump to Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="96" viewBox="0 0 112 96" role="img" aria-label="Jump to Stack">
 <title>Jump to Stack</title>
-<defs><clipPath id="k"><rect x="1" y="1" width="138" height="42" rx="21"/></clipPath><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#c2410c" stop-opacity="0"/><stop offset="0.5" stop-color="#c2410c" stop-opacity="0.35"/><stop offset="1" stop-color="#c2410c" stop-opacity="0"/></linearGradient></defs>
-<rect x="1" y="1" width="138" height="42" rx="21" fill="#f1eadb" stroke="#d6cbb2" stroke-width="1.5"/>
-<g clip-path="url(#k)"><rect x="-50" y="0" width="50" height="44" fill="url(#s)"><animateTransform attributeName="transform" type="translate" from="0 0" to="200 0" dur="3.2s" repeatCount="indefinite"/></rect></g>
-<rect x="19" y="18" width="8" height="8" rx="2" fill="#c2410c" transform="rotate(45 23 22)"><animateTransform attributeName="transform" type="rotate" from="45 23 22" to="405 23 22" dur="6s" repeatCount="indefinite"/></rect>
-<text x="38" y="27" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#1f2937">STACK</text>
+<defs></defs>
+<rect x="4" y="4" width="104" height="88" rx="18" fill="#f1eadb" stroke="#d6cbb2" stroke-width="1.5"/>
+<g transform="translate(56,38)"><g><path d="M0 3 L18 11 L0 19 L-18 11 Z" fill="#6d28d9" stroke="#fffdf7" stroke-width="1.5" stroke-linejoin="round"/></g><g><path d="M0 -7 L18 1 L0 9 L-18 1 Z" fill="#0f766e" stroke="#fffdf7" stroke-width="1.5" stroke-linejoin="round"/></g><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-7;0,0" dur="2s" repeatCount="indefinite"/><path d="M0 -17 L18 -9 L0 -1 L-18 -9 Z" fill="#c2410c" stroke="#fffdf7" stroke-width="1.5" stroke-linejoin="round"/></g></g>
+<text x="56" y="76" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#1f2937">STACK</text>
+<rect x="30" y="83" width="52" height="3" rx="1.5" fill="#d6cbb2"/>
+<rect x="30" y="83" width="0" height="3" rx="1.5" fill="#6d28d9"><animate attributeName="width" values="0;52;52;0" keyTimes="0;0.5;0.85;1" dur="3.4s" repeatCount="indefinite"/></rect>
 </svg>
